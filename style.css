@@ -1,0 +1,118 @@
+/* FUENTES */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap');
+
+/* 🎨 Fondo general */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #d8f3dc, #ffffff);
+    color: #1e293b;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* ENCABEZADO */
+h1 {
+    font-size: 2.2rem;
+    color: #1e3a8a;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* BLOQUES */
+.premisa,
+.conclusion {
+    display: inline-block;
+    margin: 15px 10px;
+    padding: 14px 20px;
+    border-radius: 16px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1; /* gris pastel */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.premisa:hover,
+.conclusion:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* SELECTORES */
+select {
+    font-size: 16px;
+    padding: 6px 10px;
+    margin: 0 5px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+select:hover {
+    background-color: #e0f2fe; 
+    border-color: #38bdf8;
+}
+
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+    background-color: #e0f2fe;
+}
+
+/* CONCL */
+.conclusion {
+    margin-top: 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #0f172a;
+    border-top: 2px solid #38bdf8;
+}
+
+/* FINAL */
+.resultado p {
+    margin-top: 25px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1e3a8a;
+}
+
+
+button {
+    margin-top: 20px;
+    background-color: #f8c4d8; 
+    color: #4a4a4a;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 3px 8px rgba(180, 100, 200, 0.35); 
+}
+
+button:hover {
+    background-color: #e4bad4; 
+    transform: scale(1.04);
+}
+
+/* EJEMPLOS */
+.ejemplos {
+    margin-top: 15px;
+}
+
+.ejemplos button {
+    margin: 8px;
+}

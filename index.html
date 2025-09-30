@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Inferencias Logicas</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <script src="operadores.js" defer></script>
+  <script src="modulos.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <main class="container">
+    
+    <!-- Cabecera -->
+    <header class="header">
+      <h1>Argumento Logico</h1>
+    </header>
+
+    <!-- Premisas -->
+    <section class="premisas">
+      <div class="premisa premisa-1">
+        <select><option value=""></option><option value="¬">¬</option></select>
+        (p
+        <select>
+          <option value="∧">∧</option>
+          <option value="∨" selected>∨</option>
+          <option value="→">→</option>
+          <option value="↔">↔</option>
+        </select>
+        q)
+      </div>
+
+      <div class="premisa premisa-2">
+        <select><option value=""></option><option value="¬">¬</option></select>
+        (p
+        <select>
+          <option value="∧">∧</option>
+          <option value="∨" selected>∨</option>
+          <option value="→">→</option>
+          <option value="↔">↔</option>
+        </select>
+        r)
+      </div>
+
+      <div class="premisa premisa-3">
+        <select><option value=""></option><option value="¬">¬</option></select>
+        (<select><option value=""></option><option value="¬">¬</option></select>
+        p
+        <select>
+          <option value="∧">∧</option>
+          <option value="∨" selected>∨</option>
+          <option value="→">→</option>
+          <option value="↔">↔</option>
+        </select>
+        <select><option value=""></option><option value="¬">¬</option></select>
+        s)
+      </div>
+
+      <div class="premisa premisa-4">
+        <select><option value=""></option><option value="¬">¬</option></select>
+        (r
+        <select>
+          <option value="∧">∧</option>
+          <option value="∨" selected>∨</option>
+          <option value="→">→</option>
+          <option value="↔">↔</option>
+        </select>
+        t)
+      </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section class="conclusion">
+      <span class="simbolo">∴</span>
+      <select><option value=""></option><option value="¬">¬</option></select>
+      p
+      <select>
+        <option value="∧">∧</option>
+        <option value="∨" selected>∨</option>
+        <option value="→">→</option>
+        <option value="↔">↔</option>
+      </select>
+      <select><option value=""></option><option value="¬">¬</option></select>
+      s
+    </section>
+
+    <!-- Resultado -->
+    <section class="resultado">
+      <p id="resultado"></p>
+    </section>
+
+    <!-- Botones -->
+    <footer class="acciones">
+      <button onclick="generateTable()">Generar</button>
+      <div class="ejemplos">
+        <button onclick="cargarEjemplo('tautologia')">Ejemplo Tautologia</button>
+        <button onclick="cargarEjemplo('invalido')">Ejemplo Invalido</button>
+      </div>
+    </footer>
+  </main>
+</body>
+
+</html>
